@@ -1,6 +1,7 @@
 [
-    { "bag": "B101", "cloths": 5 },
-    { "bag": "B202", "cloths": 3 },
-    { "bag": "B303", "cloths": 7 },
-    { "bag": "B404", "cloths": 2 }
-  ]
+    { "bag": "B101", "status": "pending" },
+    { "bag": "B202", "status": "pending" },
+    { "bag": "B303", "status": "pending" },
+    { "bag": "B404", "status": "pending" }
+]
+  

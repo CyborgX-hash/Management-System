@@ -19,7 +19,7 @@ const StatusPage = ()=>{
                 <p>Bag No. - {data.bag}</p>
                 <p>No. of Cloth - {data.cloths}</p>
                 <p>Drop Date - {data.date}</p>
-                <p>Current Status - Bag Dropped</p>
+                <p>Current Status - {data.status}</p>
                 </>
             ):(
                 <p>No bag data found currently</p>
